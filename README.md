@@ -58,12 +58,15 @@ src/
    git clone https://github.com/robemike/Advanced-OOP-Lab1.git
 
 2. Navigate into the project folder:
+   ```bash 
    cd Advanced-OOP-Lab1
 
 3. Compile all Java files:
+   ```bash 
    javac src/*.java
 
 4. Run the program:
+   ```bash 
    java src.Main
 
    
